@@ -1,0 +1,45 @@
+.timeline {
+  list-style: none;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 40px;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+}
+
+.row:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.period {
+  color: var(--text-muted);
+  font-size: 14.5px;
+  font-family: var(--font-display);
+}
+
+.role {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.company {
+  color: var(--accent-light);
+}
+
+.desc {
+  color: var(--text-muted);
+  font-size: 15.5px;
+  margin-top: 8px;
+  max-width: 640px;
+}
+
+@media (max-width: 720px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}

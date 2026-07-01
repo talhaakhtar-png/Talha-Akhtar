@@ -1,0 +1,53 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 14px 26px;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  transition:
+    transform 0.25s var(--ease-out),
+    box-shadow 0.25s var(--ease-out),
+    background-color 0.25s var(--ease-out),
+    border-color 0.25s var(--ease-out);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Gradient brand CTA */
+.primary {
+  background: var(--accent-gradient);
+  color: #fff;
+  box-shadow: var(--shadow-accent);
+}
+
+.primary:hover {
+  box-shadow: 0 14px 38px rgba(79, 70, 229, 0.5);
+}
+
+/* Outline CTA */
+.ghost {
+  color: var(--text);
+  border-color: var(--line-strong);
+}
+
+.ghost:hover {
+  border-color: var(--accent-light);
+  background: rgba(129, 140, 248, 0.08);
+}
+
+/* Light solid (used in nav) */
+.solid {
+  background: var(--text);
+  color: var(--bg);
+  padding: 10px 18px;
+  font-size: 14px;
+}
+
+.solid:hover {
+  background: #fff;
+}
